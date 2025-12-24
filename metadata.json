@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Talha Dental Clinic",
+  "description": "A professional, modern, and responsive website for Dr. Talha Dental Clinic in Jhelum, focusing on patient care and trust.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
